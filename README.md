@@ -50,7 +50,7 @@ The Christmas festival in Batroun's old town. The committee edits the program, a
 A family restaurant at the port. Reservations and WhatsApp orders come in, and the family keeps the site up to date.
 </td>
 <td width="50%" valign="top">
-<a href="https://miabiban.com"><img src="assets/site-mia.webp" width="100%" alt="The Mia Biban portfolio, with her name set huge beside a book open on one of her posters"></a>
+<a href="https://miabiban.com"><img src="assets/site-mia-2026-12.webp" width="100%" alt="The Mia Biban portfolio, with her name set huge beside a book open on one of her posters"></a>
 <br><b><a href="https://miabiban.com">Mia Biban</a></b><br>
 A visual artist's portfolio. The book on the cover flips through her work, then six chapters open it up.
 </td>

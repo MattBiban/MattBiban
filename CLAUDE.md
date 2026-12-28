@@ -14,6 +14,7 @@ The README of this repo is the front page of github.com/MattBiban. Personal proj
 ## Building
 
 - `source/build.sh` rebuilds the art. The site screenshots (`assets/site-*.webp`) are 1280 × 800 captures of the live sites, scaled to 1000 × 625.
+- GitHub keeps serving the old copy of a picture for a while. When a picture changes, give the file a new name (as with `site-mia-2026-12.webp`) and update the README.
 - Each moving picture has a `-still` version for people who switch motion off.
 - Changes go live as soon as `main` is pushed. To look first, push another branch and open its README on GitHub.
 
