@@ -1,0 +1,26 @@
+import {createRequire} from 'module';
+import fs from 'fs'; const require=createRequire(import.meta.url);
+const {chromium}=require('playwright-core');
+const I=''; const out='frames'; fs.rmSync(out,{recursive:true,force:true}); fs.mkdirSync(out);
+const b=await chromium.launch();
+const p=await b.newPage({viewport:{width:1520,height:855}}); await p.goto(new URL('atelier.html',import.meta.url).href); await p.evaluate(()=>document.fonts.load('800 100px Fig'));
+const P1='A small wooden fishing boat at dusk carrying a glowing mirrored disco ball instead of fish…', P2='Make it snow';
+const fr=[]; const add=(o,ms)=>fr.push([o,ms]);
+add({caret:true,go:0},700);
+const w=P1.split(' '); for(let i=1;i<=w.length;i++) add({text:w.slice(0,i).join(' '),caret:true,go:i>1},i===w.length?600:95);
+const run=(st,o)=>({text:P1,status:st,go:0,...o});
+for(let i=0;i<5;i++) add(run('Step 1 of 4',{noise:1}),110);
+add(run('Step 1 of 4',{img:I+'boat1-s1.jpg',noise:.45}),110);
+add(run('Step 2 of 4',{img:I+'boat1-s1.jpg'}),750); add(run('Step 3 of 4',{img:I+'boat1-s2.jpg'}),650); add(run('Step 4 of 4',{img:I+'boat1-s3.jpg'}),650);
+for(const m of [.35,.7]) add(run('Step 4 of 4',{img:I+'boat1-s3.jpg',over:I+'boat.webp',mix:m}),70);
+add({img:I+'boat.webp',text:P1},2600);
+add({img:I+'boat.webp',caret:true,go:0},500);
+const v=P2.split(''); for(let i=2;i<=v.length;i+=2) add({img:I+'boat.webp',text:v.slice(0,i).join(''),caret:true},90);
+add({img:I+'boat.webp',text:P2,caret:true},450);
+const ed=(st,o)=>({text:P2,status:st,go:0,...o});
+add(ed('Step 1 of 4',{img:I+'boat.webp',noise:.5}),110); add(ed('Step 1 of 4',{img:I+'boat.webp',noise:.62}),110); add(ed('Step 1 of 4',{img:I+'snow-s1.jpg',noise:.4}),110);
+add(ed('Step 2 of 4',{img:I+'snow-s1.jpg'}),600); add(ed('Step 3 of 4',{img:I+'snow-s2.jpg'}),500); add(ed('Step 4 of 4',{img:I+'snow-s3.jpg'}),500);
+for(const m of [.35,.7]) add(ed('Step 4 of 4',{img:I+'snow-s3.jpg',over:I+'snow.webp',mix:m}),70);
+add({img:I+'snow.webp',text:P2},3600);
+fr.unshift([fr.at(-1)[0],2600]); fr.at(-1)[1]=1200; let i=0; const args=[]; for(const [o,ms] of fr){ await p.evaluate(o=>window.f(o),o); const f=`${out}/${String(i++).padStart(3,'0')}.png`; await p.screenshot({path:f,omitBackground:true}); args.push('-d',ms,f); }
+fs.writeFileSync(out+'/args.txt',args.join('\n')); console.log(fr.length,'frames',fr.reduce((a,f)=>a+f[1],0)/1000,'s'); await b.close();

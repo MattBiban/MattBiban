@@ -1,30 +1,72 @@
-# Hi, I'm Matthew Biban 👋
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/header-still.svg"><img src="assets/header.svg" width="100%" alt="Matthew Biban, with the surname drawn as four vibrating bass strings and three spinning records"></picture>
 
-I'm Head of Technology at [off-brand](https://off-brand.xyz), where I joined as part of the founding team. I build the systems that turn marketing strategy into one seamless workflow: conversational sales and lead qualification, the websites and tools a client's team uses every day, and the automation that connects them. That work stays private.
+I'm Head of Technology at [off-brand](https://off-brand.xyz) and I play bass in [BINKY](https://binkymusic.com), a nu disco trio from Batroun, Lebanon. The rest of the time I build my own things, starting with these three.
 
-I also play bass in [BINKY](https://binkymusic.com). Below is what I can share from off-brand, then my own projects. Most of the repositories are private, and I'm happy to walk through the code on request.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/atelier-still.webp"><img src="assets/atelier.webp" width="100%" alt="Atelier: a sentence is typed, a picture of a disco ball in a fishing boat forms out of noise, then the words Make it snow turn it into a winter scene"></picture>
 
-## At off-brand
+**Type a sentence, get a picture, and nothing leaves the Mac.** Atelier is an image studio I built around the FLUX models. You watch the picture form step by step, then change it by saying what you want. Everything above came out of it, on a laptop, at about a minute a picture.
 
-- **AI lead qualification and intake system**: a conversational AI system that runs a brand's first conversations with prospects, qualifies each lead, turns the conversation into a structured brief for the team and books the follow-up meeting, so no enquiry waits and no lead goes cold. TypeScript conversation engine, Python service layer with Redis memory, FastAPI booking service and a scenario-based eval suite.
-- **Event production company website**: a multi-page website for an event production company working across the UAE, Saudi Arabia and Lebanon, with a brand film and project case studies. Built to WCAG 2.2 AA with Astro and TypeScript, with a typed content model and a coded brand reel.
+Python, FastAPI, mflux, plain JavaScript · Private code, demo on request
+
+<br>
+
+<a href="https://github.com/MattBiban/Tributary"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/tributary-still.svg"><img src="assets/tributary.svg" width="100%" alt="Tributary: four sounds, each with a fader, flow as pink and orange streams to you, your call and your stream"></picture></a>
+
+**A free audio mixer for Windows.** Give your game, music, voice chat and mic a fader each, then decide what you hear and what everyone else hears. One switch cleans up your microphone, on your own PC.
+
+[Download](https://github.com/MattBiban/Tributary/releases/latest) · [See how it works](https://github.com/MattBiban/Tributary#readme) · C#, .NET 10 · Open source
+
+<br>
+
+<a href="https://github.com/MattBiban/LinkBraid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/linkbraid-still.svg"><img src="assets/linkbraid.svg" width="100%" alt="LinkBraid: Ethernet, Wi-Fi and phone lines run into a Combine button and come out as one braid"></picture></a>
+
+**A free Windows app that uses all your internet at once.** On my PC, 24 Mbps of cable and 47 Mbps of Wi-Fi became 72.5 Mbps together. Gaming mode keeps one line clear, so a big download doesn't touch your ping.
+
+[Download](https://github.com/MattBiban/LinkBraid/releases/latest) · [See how it works](https://github.com/MattBiban/LinkBraid#readme) · C#, .NET 10 · Open source
+
+<br>
 
 ## Websites
 
-| Project | What it is | Built with |
-|---|---|---|
-| [BINKY](https://binkymusic.com) | Official site of a nu disco trio from Batroun, Lebanon, with a custom admin dashboard and day/night themes | HTML, CSS, JavaScript, Firebase Hosting, Firestore |
-| [Batroun Capitale de Noël](https://batroun-capitale-de-noel.mattbiban.workers.dev) | Website for the Christmas festival in Batroun's old town, with a content editor for the organisers | Astro, Cloudflare Workers, Decap CMS |
-| [Oyster's Seafood](https://oysters-seafood.mattbiban.workers.dev) | Website for a family-owned seafood restaurant at the old port of Batroun, editable by the family without a developer | Astro, Cloudflare Workers, Decap CMS |
-| [Mia Biban](https://miabiban.com) | Portfolio for a communication and visual artist | HTML, CSS, JavaScript, Firebase Hosting |
-| [Flexible Packaging Industries](https://fpi-packaging.web.app) | Website for a packaging manufacturer (pouches, labels and reels) | HTML, CSS, JavaScript, Firebase Hosting |
-| Wedding weekend site | Event site for a private wedding, with RSVPs collected into Google Sheets | HTML, CSS, JavaScript, Firebase Hosting, Google Apps Script |
+The first three come with an editor, so the people who own them change what they like without calling me.
 
-## Apps and tools
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://binkymusic.com"><img src="assets/site-binky.webp" width="100%" alt="The BINKY website, with the band on stage"></a>
+<br><b><a href="https://binkymusic.com">BINKY</a></b><br>
+My band's site: the music, the live dates, bookings, and a press kit promoters can lift from.
+</td>
+<td width="50%" valign="top">
+<a href="https://batrouncapitaledenoel.com"><img src="assets/site-noel.webp" width="100%" alt="The Batroun Capitale de Noël website, with Santa in a lit-up fishing boat"></a>
+<br><b><a href="https://batrouncapitaledenoel.com">Batroun Capitale de Noël</a></b><br>
+The Christmas festival in Batroun's old town. The committee edits the program, and changes are live in about two minutes.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://oysterseafoodbar.com"><img src="assets/site-oysters.webp" width="100%" alt="The Oyster's Seafood Bar website, with a seafood table by the sea"></a>
+<br><b><a href="https://oysterseafoodbar.com">Oyster's Seafood Bar</a></b><br>
+A family restaurant at the port. Reservations and WhatsApp orders come in, and the family keeps the site up to date.
+</td>
+<td width="50%" valign="top">
+<a href="https://miabiban.com"><img src="assets/site-mia.webp" width="100%" alt="The Mia Biban portfolio, with the word Portfolio set large on paper"></a>
+<br><b><a href="https://miabiban.com">Mia Biban</a></b><br>
+A visual artist's portfolio that reads like a printed book, in six chapters.
+</td>
+</tr>
+</table>
 
-- **Atelier**: a local image generation studio for FLUX models on Apple Silicon. FastAPI and mflux back end, plain HTML, CSS and JavaScript front end. Nothing leaves the Mac.
-- **Catinder**: an iOS app in SwiftUI with Firebase authentication, user profiles and matches.
+Also: a [packaging manufacturer](https://fpi-packaging.web.app), a wedding weekend site with RSVPs that land in the couple's own Google Sheet, and Catinder, the SwiftUI app I graduated with.
 
-## Tools I work with
+## The day job
 
-HTML, CSS, JavaScript, TypeScript, Python, Swift, Lua · Astro, Next.js, Fastify, FastAPI, Expo / React Native, SwiftUI · Firebase, Cloudflare Workers, Vercel, Railway · LLM apps and agents
+At [off-brand](https://off-brand.xyz), a brand and systems studio, I run the technology. I build AI that holds a brand's first conversations and hands the team a clear brief, the sites and tools clients use every day, and the automation that ties it all together. That work stays private, so ask me about it.
+
+## Say hi
+
+[LinkedIn](https://www.linkedin.com/in/mattbiban) · [mattbiban@gmail.com](mailto:mattbiban@gmail.com) · English, Arabic, French
+
+**Most used:** TypeScript, Python, C#, JavaScript, Swift · Astro, Next.js, FastAPI, .NET, SwiftUI · Cloudflare, Firebase, Google Cloud · Claude API, FLUX
+
+<sub>Liner notes: my name is strung like a bass, gauges .105 .085 .065 .045, playing octaves at 112 BPM. The records turn at 33⅓.</sub>

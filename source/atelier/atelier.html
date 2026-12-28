@@ -1,0 +1,25 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:Fig;src:url(../figtree.woff2);font-weight:300 900}
+*{box-sizing:border-box;margin:0}body{width:1520px;height:855px;overflow:hidden;background:transparent;font-family:Fig}
+#c{position:relative;width:1520px;height:855px;border-radius:25px;overflow:hidden;background:#212121}
+#c>img,#n{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#shade{position:absolute;inset:0;background:linear-gradient(#0a1a2ac4,#0a1a2a00 38%)}
+h1{position:absolute;left:60px;top:40px;font-size:127px;line-height:1;font-weight:800;letter-spacing:-.025em;color:#fff}
+p{position:absolute;right:64px;top:55px;font-size:42px;line-height:54px;font-weight:500;color:#fff;text-align:right}
+#b{position:absolute;left:60px;right:60px;bottom:52px;min-height:112px;border-radius:56px;background:#fff;display:flex;align-items:center;padding:20px 24px 20px 48px;gap:28px;color:#16181b}
+#t{flex:1;font-size:39px;line-height:48px;font-weight:500;letter-spacing:-.005em}
+#t i{display:inline-block;width:4px;height:40px;background:#16181b;vertical-align:-7px;margin-left:4px;border-radius:2px}
+#s{font-size:33px;font-weight:600;color:#6a7077;white-space:nowrap}
+#go{width:72px;height:72px;border-radius:50%;background:#16181b;flex:none;display:grid;place-items:center}
+</style><div id=c><img id=a><img id=z><canvas id=n width=190 height=107></canvas><div id=shade></div><h1>Atelier</h1><p>An image studio that<br>runs entirely on a Mac.</p>
+<div id=b><div id=t></div><div id=s></div><div id=go><svg width=36 height=36 viewBox="0 0 24 24" fill=none stroke=#fff stroke-width=2.6 stroke-linecap=round stroke-linejoin=round><path d="M12 19V5M6 11l6-6 6 6"/></svg></div></div></div>
+<script>
+const $=i=>document.getElementById(i); let seed=1; const R=()=>(seed=(seed*16807)%2147483647)/2147483647;
+window.f=async({img,over,mix=0,noise=0,text="",caret=false,status="",go=1})=>{
+  const set=async(e,s)=>{ if(!s){e.style.display='none';return} e.style.display='block'; if(!e.src.endsWith(s)){e.src=s; await e.decode()} };
+  await set($('a'),img); await set($('z'),over); $('z').style.opacity=mix;
+  const n=$('n'); n.style.opacity=noise; if(noise){const x=n.getContext('2d'),d=x.createImageData(190,107); for(let i=0;i<d.data.length;i+=4){d.data[i]=40+R()*150;d.data[i+1]=50+R()*140;d.data[i+2]=70+R()*160;d.data[i+3]=255} x.putImageData(d,0,0)}
+  $('shade').style.opacity=img||noise?1:0;
+  $('t').innerHTML=text+(caret?'<i></i>':''); $('s').textContent=status; $('go').style.background=go?'#16181b':'#c9ced3';
+};
+</script>
